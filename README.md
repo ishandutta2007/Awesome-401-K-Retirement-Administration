@@ -2,31 +2,33 @@
   <img src="assets/banner.svg" alt="Awesome 401(k) &amp; Retirement Administration Banner" width="100%" />
 </p>
 
-# Awesome 401(k) & Retirement Administration [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# 🏦 Awesome 401(k) & Retirement Administration [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Curated directory of **open-source 401(k) & retirement plan administration software**, **HRIS payroll deduction engines**, **actuarial simulation libraries**, **portfolio rebalancing tools**, and **SaaS 401(k) recordkeepers** (with transparent pricing, company scale, and SECURE 2.0 free-offset comparisons).
+> ✨ Curated directory of **open-source 401(k) & retirement plan administration software**, **HRIS payroll deduction engines**, **actuarial simulation libraries**, **portfolio rebalancing tools**, and **SaaS 401(k) recordkeepers** (with transparent pricing, company scale, and SECURE 2.0 free-offset comparisons).
 
-Whether you are an HR engineering team building automated pre-tax/Roth 401(k) payroll deductions, an actuary or fintech developer modeling defined-contribution (DC) retirement drawdowns and ERISA Form 5500/1099-R reporting, or an employer comparing commercial 401(k) plan administrators, this repository organizes the leading open-source repositories (ranked by GitHub stars) and hosted platforms (ranked by company scale).
+Whether you are an HR engineering team building automated pre-tax/Roth 401(k) payroll deductions, an actuary or fintech developer modeling defined-contribution (DC) retirement drawdowns and ERISA Form 5500/1099-R reporting, or an employer comparing commercial 401(k) plan administrators, this repository organizes the leading open-source repositories (ranked by GitHub stars ⭐) and hosted platforms (ranked by company scale 📈).
 
-## Contents
+## 📚 Contents
 
-- [Open-Source Software](#open-source-software)
-  - [Full-Featured HRIS, ERP & Payroll with Benefits/401(k) Deductions](#full-featured-hris-erp--payroll-with-benefits401k-deductions)
-  - [Retirement Planning, Withdrawal & Actuarial Simulation Engines](#retirement-planning-withdrawal--actuarial-simulation-engines)
-  - [Portfolio Management, Asset Allocation & Rebalancing Tools](#portfolio-management-asset-allocation--rebalancing-tools)
-  - [Personal Retirement Account & Net-Worth Trackers](#personal-retirement-account--net-worth-trackers)
-  - [Tax Compliance & Plan Reporting Libraries](#tax-compliance--plan-reporting-libraries)
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-- [Contributing](#contributing)
-- [License](#license)
+- [🏦 Open-Source Software](#open-source-software)
+  - [💼 Full-Featured HRIS, ERP & Payroll with Benefits/401(k) Deductions](#full-featured-hris-erp--payroll-with-benefits401k-deductions)
+  - [📈 Retirement Planning, Withdrawal & Actuarial Simulation Engines](#retirement-planning-withdrawal--actuarial-simulation-engines)
+  - [⚖️ Portfolio Management, Asset Allocation & Rebalancing Tools](#portfolio-management-asset-allocation--rebalancing-tools)
+  - [💰 Personal Retirement Account & Net-Worth Trackers](#personal-retirement-account--net-worth-trackers)
+  - [🧾 Tax Compliance & Plan Reporting Libraries](#tax-compliance--plan-reporting-libraries)
+- [☁️ SaaS / Hosted Platforms](#saas--hosted-platforms)
+  - [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [❓ Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
+- [🤝 Contributing](#contributing)
+- [📜 License](#license)
 
 ---
 
-## Open-Source Software
+<a id="open-source-software"></a>
+## 🏦 Open-Source Software
 
-### Full-Featured HRIS, ERP & Payroll with Benefits/401(k) Deductions
+<a id="full-featured-hris-erp--payroll-with-benefits401k-deductions"></a>
+### 💼 Full-Featured HRIS, ERP & Payroll with Benefits/401(k) Deductions
 
 * [Odoo HR & Payroll](https://odoo.com) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Modular open-source ERP and HR suite featuring customizable salary rules, pre-tax/Roth 401(k) employee deductions, and employer matching structures. ([Source Code](https://github.com/odoo/odoo))
 * [ERPNext HR & Payroll](https://erpnext.com) [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) - Open-source ERP and payroll platform supporting recurring retirement benefit deductions, employer contribution components, and general ledger posting. ([Source Code](https://github.com/frappe/erpnext))
@@ -42,7 +44,8 @@ Whether you are an HR engineering team building automated pre-tax/Roth 401(k) pa
 * [Hafta](https://github.com/highoncarbs/Hafta) [![GitHub stars](https://img.shields.io/github/stars/highoncarbs/Hafta?style=social&color=white)](https://github.com/highoncarbs/Hafta/stargazers) - Open-source payroll processing and employee management suite built with Python/Flask and Vue. ([Source Code](https://github.com/highoncarbs/Hafta))
 * [PayrollEngine](https://github.com/Payroll-Engine/PayrollEngine) [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers) - API-first, regulation-driven multi-country payroll engine supporting configurable statutory withholdings and retirement benefit rules. ([Source Code](https://github.com/Payroll-Engine/PayrollEngine))
 
-### Retirement Planning, Withdrawal & Actuarial Simulation Engines
+<a id="retirement-planning-withdrawal--actuarial-simulation-engines"></a>
+### 📈 Retirement Planning, Withdrawal & Actuarial Simulation Engines
 
 * [chainladder-python](https://github.com/casact/chainladder-python) [![GitHub stars](https://img.shields.io/github/stars/casact/chainladder-python?style=social&color=white)](https://github.com/casact/chainladder-python/stargazers) - Open-source Python actuarial reserving and liability projection library maintained by the Casualty Actuarial Society. ([Source Code](https://github.com/casact/chainladder-python))
 * [lifelib](https://lifelib.io) [![GitHub stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers) - Open-source Python actuarial science library for mortality modeling, annuity valuation, and defined-contribution/defined-benefit liability projections. ([Source Code](https://github.com/lifelib-dev/lifelib))
@@ -57,7 +60,8 @@ Whether you are an HR engineering team building automated pre-tax/Roth 401(k) pa
 * [OpenPension](https://github.com/hasadna/open_pension) [![GitHub stars](https://img.shields.io/github/stars/hasadna/open_pension?style=social&color=white)](https://github.com/hasadna/open_pension/stargazers) - Open-source civic-tech platform for parsing, auditing, and visualizing institutional pension fund asset allocations and fee disclosures. ([Source Code](https://github.com/hasadna/open_pension))
 * [ficalc](https://ficalc.app) [![GitHub stars](https://img.shields.io/github/stars/johnschoeman/ficalc-app?style=social&color=white)](https://github.com/johnschoeman/ficalc-app/stargazers) - Open-source financial independence and retirement drawdown calculator supporting complex income streams, Social Security, and custom withdrawal rules. ([Source Code](https://github.com/johnschoeman/ficalc-app))
 
-### Portfolio Management, Asset Allocation & Rebalancing Tools
+<a id="portfolio-management-asset-allocation--rebalancing-tools"></a>
+### ⚖️ Portfolio Management, Asset Allocation & Rebalancing Tools
 
 * [Wealthfolio](https://wealthfolio.app) [![GitHub stars](https://img.shields.io/github/stars/wealthfolio/wealthfolio?style=social&color=white)](https://github.com/wealthfolio/wealthfolio/stargazers) - Local-first, open-source desktop wealth and retirement portfolio tracker with asset allocation and net-worth analytics. ([Source Code](https://github.com/wealthfolio/wealthfolio))
 * [Ghostfolio](https://ghostfol.io) [![GitHub stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers) - Open-source, privacy-first wealth management dashboard for tracking retirement asset classes, fees, and portfolio diversification. ([Source Code](https://github.com/ghostfolio/ghostfolio))
@@ -70,7 +74,8 @@ Whether you are an HR engineering team building automated pre-tax/Roth 401(k) pa
 * [empyrical](https://github.com/quantopian/empyrical) [![GitHub stars](https://img.shields.io/github/stars/quantopian/empyrical?style=social&color=white)](https://github.com/quantopian/empyrical/stargazers) - Open-source library of common financial risk and performance metrics used to evaluate institutional and retirement fund performance. ([Source Code](https://github.com/quantopian/empyrical))
 * [PortfolioManager](https://github.com/krishnakuruvadi/portfoliomanager) [![GitHub stars](https://img.shields.io/github/stars/krishnakuruvadi/portfoliomanager?style=social&color=white)](https://github.com/krishnakuruvadi/portfoliomanager/stargazers) - Python/Django financial goal tracker for 401(k)s, mutual funds, RSUs, ESPPs, and long-term retirement milestones. ([Source Code](https://github.com/krishnakuruvadi/portfoliomanager))
 
-### Personal Retirement Account & Net-Worth Trackers
+<a id="personal-retirement-account--net-worth-trackers"></a>
+### 💰 Personal Retirement Account & Net-Worth Trackers
 
 * [Maybe Finance](https://maybefinance.com) [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers) - Open-source personal finance and wealth management app with investment account tracking and retirement projection tools (archived upstream; continued by Sure). ([Source Code](https://github.com/maybe-finance/maybe))
 * [Actual Budget](https://actualbudget.org) [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) - Local-first personal finance and retirement nest-egg tracking tool with multi-account balance history and forecasting. ([Source Code](https://github.com/actualbudget/actual))
@@ -83,7 +88,8 @@ Whether you are an HR engineering team building automated pre-tax/Roth 401(k) pa
 * [Paisa](https://github.com/ananthakumaran/paisa) [![GitHub stars](https://img.shields.io/github/stars/ananthakumaran/paisa?style=social&color=white)](https://github.com/ananthakumaran/paisa/stargazers) - Open-source personal finance and retirement net-worth dashboard built on top of plain-text ledger/hledger files. ([Source Code](https://github.com/ananthakumaran/paisa))
 * [Fava](https://beancount.github.io/fava/) [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers) - Interactive web interface and portfolio visualization frontend for Beancount plain-text retirement ledgers. ([Source Code](https://github.com/beancount/fava))
 
-### Tax Compliance & Plan Reporting Libraries
+<a id="tax-compliance--plan-reporting-libraries"></a>
+### 🧾 Tax Compliance & Plan Reporting Libraries
 
 * [pdf-lib](https://pdf-lib.js.org) [![GitHub stars](https://img.shields.io/github/stars/Hopding/pdf-lib?style=social&color=white)](https://github.com/Hopding/pdf-lib/stargazers) - JavaScript library for programmatically populating IRS Form 5500, Form 1099-R, and participant Summary Plan Description (SPD) documents. ([Source Code](https://github.com/Hopding/pdf-lib))
 * [Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator) [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers) - Open-source US federal individual income and payroll tax simulation model including pre-tax retirement deferral rules. ([Source Code](https://github.com/PSLmodels/Tax-Calculator))
@@ -94,9 +100,11 @@ Whether you are an HR engineering team building automated pre-tax/Roth 401(k) pa
 
 ---
 
-## SaaS / Hosted Platforms
+<a id="saas--hosted-platforms"></a>
+## ☁️ SaaS / Hosted Platforms
 
-### Sector Overview & Market Dynamics
+<a id="sector-overview--market-dynamics"></a>
+### 📊 Sector Overview & Market Dynamics
 
 The U.S. defined-contribution (DC) retirement administration sector oversees roughly **$15 trillion in DC assets**—including over **$10.8 trillion in 401(k) plans** within a **$51 trillion+ total U.S. retirement market**—supporting a multi-billion-dollar annual recordkeeping, compliance, and fiduciary advisory revenue pool. Market structure is **heavily bifurcated and scale-concentrated at the top**: enterprise and mega-plans exhibit winner-take-most concentration led by Fidelity (~41% of named Form 5500 DC assets), Empower, and Vanguard, whereas the small-and-midsize business (SMB) micro-plan segment remains **moderately fragmented** across payroll-integrated SaaS platforms, fintech recordkeepers, and specialized third-party administrators (TPAs).
 
@@ -113,7 +121,8 @@ The U.S. defined-contribution (DC) retirement administration sector oversees rou
 
 ---
 
-## Frequently Asked Questions (FAQ)
+<a id="frequently-asked-questions-faq"></a>
+## ❓ Frequently Asked Questions (FAQ)
 
 ### What is the difference between open-source HRIS/payroll tools and commercial 401(k) recordkeepers?
 Open-source HRIS, ERP, and payroll platforms (such as Odoo, ERPNext, Frappe HRMS, and PayrollEngine) manage employee eligibility, salary structures, pre-tax/Roth deferral calculations, and general ledger accounting, whereas commercial SaaS recordkeepers (such as Fidelity NetBenefits, Empower, Human Interest, Vestwell, Betterment at Work, and Guideline) serve as regulated trust custodians, ERISA 3(16)/3(38) fiduciaries, and IRS Form 5500 filers.
@@ -126,15 +135,17 @@ Developers building retirement and benefits software commonly combine rules engi
 
 ---
 
-## Contributing
+<a id="contributing"></a>
+## 🤝 Contributing
 
-Contributions are welcome! To suggest an open-source 401(k), payroll, actuarial, or retirement-planning repository, or to update SaaS pricing and scale metrics:
+Contributions are welcome! 🙌 To suggest an open-source 401(k), payroll, actuarial, or retirement-planning repository, or to update SaaS pricing and scale metrics:
 
-1. Fork the repository and create a new branch.
-2. Verify that open-source entries link to an active public GitHub repository and include the `style=social&color=white` star badge pointing to `/stargazers` in descending star order.
-3. Verify that SaaS entries include specific starting-tier pricing, free-tier/trial limits, and company scale figures sorted descending.
-4. Open a pull request with a brief summary of your sources.
+1. 🍴 Fork the repository and create a new branch.
+2. ⭐ Verify that open-source entries link to an active public GitHub repository and include the `style=social&color=white` star badge pointing to `/stargazers` in descending star order.
+3. 💵 Verify that SaaS entries include specific starting-tier pricing, free-tier/trial limits, and company scale figures sorted descending.
+4. 🚀 Open a pull request with a brief summary of your sources.
 
-## License
+<a id="license"></a>
+## 📜 License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](LICENSE). 📄
