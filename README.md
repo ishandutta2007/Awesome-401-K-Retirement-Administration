@@ -10,6 +10,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-401-K-Retirement-Administration/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-401-K-Retirement-Administration?style=flat-square" alt="GitHub Forks" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="License: MIT" /></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 > ✨ Curated directory of **open-source 401(k) & retirement plan administration software**, **HRIS payroll deduction engines**, **actuarial simulation libraries**, **portfolio rebalancing tools**, and **SaaS 401(k) recordkeepers** (with transparent pricing, company scale, and SECURE 2.0 free-offset comparisons).
