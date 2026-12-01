@@ -2,7 +2,15 @@
   <img src="assets/banner.svg" alt="Awesome 401(k) &amp; Retirement Administration Banner" width="100%" />
 </p>
 
-# 🏦 Awesome 401(k) & Retirement Administration [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# 🏦 Awesome 401(k) & Retirement Administration
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-401-K-Retirement-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-401-K-Retirement-Administration?style=flat-square&color=brightgreen" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-401-K-Retirement-Administration/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-401-K-Retirement-Administration?style=flat-square" alt="GitHub Forks" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="License: MIT" /></a>
+  <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+</p>
 
 > ✨ Curated directory of **open-source 401(k) & retirement plan administration software**, **HRIS payroll deduction engines**, **actuarial simulation libraries**, **portfolio rebalancing tools**, and **SaaS 401(k) recordkeepers** (with transparent pricing, company scale, and SECURE 2.0 free-offset comparisons).
 
