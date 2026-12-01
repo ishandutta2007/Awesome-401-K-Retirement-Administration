@@ -140,6 +140,10 @@ A curated list of the best open-source 401(k) & retirement plan administration s
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
+
+The U.S. defined-contribution (DC) retirement administration sector oversees roughly **$15 trillion in DC assets**—including over **$10.8 trillion in 401(k) plans** within a **$51 trillion+ total U.S. retirement market**—supporting a multi-billion-dollar annual recordkeeping, compliance, and fiduciary advisory revenue pool. Market structure is **heavily bifurcated and scale-concentrated at the top**: enterprise and mega-plans exhibit winner-take-most concentration led by Fidelity (~41% of named Form 5500 DC assets), Empower, and Vanguard, whereas the small-and-midsize business (SMB) micro-plan segment remains **moderately fragmented** across payroll-integrated SaaS platforms, fintech recordkeepers, and specialized third-party administrators (TPAs).
+
 | Platform | Company Scale (Revenue / Valuation) | Description | Starting Pricing | Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
 | [Fidelity NetBenefits](https://fidelity.com) | **$37.7B** annual revenue (FY2025, FMR LLC; $7.8T AUM / $19.9T AUA) | Enterprise workplace retirement recordkeeping and participant portal offering institutional fund lineups, financial wellness tools, and full-service administration. | Fidelity Advantage 401(k) starts at **$100/month** employer admin fee + **$500** one-time setup + **<$10/month** per participant + **0.125%/quarter** managed advisory fee (0% expense ratio Fidelity ZERO core funds). | **No permanently free tier or software free trial**; free guided plan consultation available, and eligible ≤100-employee employers can claim up to **$16,500** in SECURE 2.0 federal tax credits over the first 3 years. |
