@@ -29,6 +29,8 @@ Whether you are an HR engineering team building automated pre-tax/Roth 401(k) pa
   - [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [❓ Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [🤝 Contributing](#contributing)
+- [💖 Support](#support)
+- [⭐ Star History](#star-history)
 - [📜 License](#license)
 
 ---
@@ -153,6 +155,20 @@ Contributions are welcome! 🙌 To suggest an open-source 401(k), payroll, actua
 2. ⭐ Verify that open-source entries link to an active public GitHub repository and include the `style=social&color=white` star badge pointing to `/stargazers` in descending star order.
 3. 💵 Verify that SaaS entries include specific starting-tier pricing, free-tier/trial limits, and company scale figures sorted descending.
 4. 🚀 Open a pull request with a brief summary of your sources.
+
+<a id="support"></a>
+## 💖 Support
+
+Thank you so much for exploring **Awesome 401(k) & Retirement Administration**! 🙏 If you found this curated directory helpful for your payroll engineering, actuarial modeling, or retirement plan evaluation:
+
+- ⭐ **Star** this repository to help more developers and HR teams discover it.
+- 🍴 **Fork** it to customize or contribute new open-source 401(k) and benefits tools.
+- 📢 **Share** it with colleagues, fintech builders, and retirement-tech communities.
+- ☕ **Buy me a coffee / Sponsor** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and open-source maintenance!
+
+<a id="star-history"></a>
+##  Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-401-K-Retirement-Administration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-401-K-Retirement-Administration&type=date&legend=top-left)
 
 <a id="license"></a>
 ## 📜 License
