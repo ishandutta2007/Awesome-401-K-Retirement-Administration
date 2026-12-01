@@ -42,95 +42,71 @@ A curated list of the best open-source 401(k) & retirement plan administration s
 
 ## Open-Source Software
 
-
-
 ### Full-Featured HRIS, ERP & Payroll with Benefits/401(k) Deductions
 
-
-
-* [Odoo HR & Payroll](https://odoo.com) - Modular open-source ERP and HR suite featuring customizable salary rules, pre-tax/Roth 401(k) employee deductions, and employer matching structures. ([Source Code](https://github.com))
-
-* [ERPNext HR & Payroll](https://erpnext.com) - Open-source ERP and payroll platform supporting recurring retirement benefit deductions, employer contribution components, and general ledger posting. ([Source Code](https://github.com))
-
-* [OrangeHRM](https://orangehrm.com) - Comprehensive open-source Human Resource Management system for tracking employee benefit enrollments, eligibility, and retirement plan records. ([Source Code](https://github.com))
-
-* [Sentrifugo](http://sentrifugo.com) - Free and open-source human resource management system featuring employee self-service, compensation tracking, and benefits administration. ([Source Code](https://github.com))
-
-* [IceHrm](https://icehrm.com) - Open-source HRIS and employee management platform supporting custom payroll deduction rules and benefit plan tracking. ([Source Code](https://github.com))
-
-* [Horilla](https://horilla.com) - Free, open-source HR and payroll management software built with Django supporting custom allowance and retirement deduction components. ([Source Code](https://github.com))
-
-* [Apache OFBiz HR](https://apache.org) - Enterprise open-source automation suite with built-in payroll processing, employee benefit packages, and accounting integration. ([Source Code](https://github.com))
-
-* [Dolibarr HRM](https://dolibarr.org) - Open-source ERP and HR module for managing employee salaries, social/retirement contributions, and accounting exports. ([Source Code](https://github.com))
-
-
+* [Odoo HR & Payroll](https://odoo.com) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Modular open-source ERP and HR suite featuring customizable salary rules, pre-tax/Roth 401(k) employee deductions, and employer matching structures. ([Source Code](https://github.com/odoo/odoo))
+* [ERPNext HR & Payroll](https://erpnext.com) [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) - Open-source ERP and payroll platform supporting recurring retirement benefit deductions, employer contribution components, and general ledger posting. ([Source Code](https://github.com/frappe/erpnext))
+* [Akaunting](https://akaunting.com) [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) - Open-source accounting and payroll platform supporting employee salary tracking, deduction rules, and financial reporting. ([Source Code](https://github.com/akaunting/akaunting))
+* [Frappe HRMS](https://frappe.io/hr) [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) - Dedicated open-source HR and payroll software suite supporting structured salary components, tax slabs, and retirement benefit deductions. ([Source Code](https://github.com/frappe/hrms))
+* [Ever Gauzy](https://gauzy.co) [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers) - Open-source business management, HRM, and payroll platform supporting employee compensation, benefits administration, and time tracking. ([Source Code](https://github.com/ever-co/ever-gauzy))
+* [Dolibarr HRM](https://dolibarr.org) [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) - Open-source ERP and HR module for managing employee salaries, social/retirement contributions, and accounting exports. ([Source Code](https://github.com/Dolibarr/dolibarr))
+* [Horilla](https://horilla.com) [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers) - Free, open-source HR and payroll management software built with Django supporting custom allowance and retirement deduction components. ([Source Code](https://github.com/horilla/horilla-hr))
+* [OrangeHRM](https://orangehrm.com) [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) - Comprehensive open-source Human Resource Management system for tracking employee benefit enrollments, eligibility, and retirement plan records. ([Source Code](https://github.com/orangehrm/orangehrm))
+* [Apache OFBiz HR](https://ofbiz.apache.org) [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers) - Enterprise open-source automation suite with built-in payroll processing, employee benefit packages, and accounting integration. ([Source Code](https://github.com/apache/ofbiz-framework))
+* [IceHrm](https://icehrm.com) [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) - Open-source HRIS and employee management platform supporting custom payroll deduction rules and benefit plan tracking. ([Source Code](https://github.com/gamonoid/icehrm))
+* [Sentrifugo](http://sentrifugo.com) [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers) - Free and open-source human resource management system featuring employee self-service, compensation tracking, and benefits administration. ([Source Code](https://github.com/sapplica/sentrifugo))
+* [Hafta](https://github.com/highoncarbs/Hafta) [![GitHub stars](https://img.shields.io/github/stars/highoncarbs/Hafta?style=social&color=white)](https://github.com/highoncarbs/Hafta/stargazers) - Open-source payroll processing and employee management suite built with Python/Flask and Vue. ([Source Code](https://github.com/highoncarbs/Hafta))
+* [PayrollEngine](https://github.com/Payroll-Engine/PayrollEngine) [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers) - API-first, regulation-driven multi-country payroll engine supporting configurable statutory withholdings and retirement benefit rules. ([Source Code](https://github.com/Payroll-Engine/PayrollEngine))
 
 ### Retirement Planning, Withdrawal & Actuarial Simulation Engines
 
-
-
-* [cFIREsim](https://cfiresim.com) - Open-source historical Monte Carlo and cycle-based retirement portfolio simulator for testing 401(k) longevity and withdrawal strategies. ([Source Code](https://github.com))
-
-* [FIRECalc](https://firecalc.com) - Classic retirement simulation engine evaluating portfolio survival rates across historical market cycles, fees, and contribution schedules.
-
-* [ficalc](https://ficalc.app) - Open-source financial independence and retirement drawdown calculator supporting complex income streams, Social Security, and custom withdrawal rules. ([Source Code](https://github.com))
-
-* [Rich, Broke or Dead?](https://engaging-data.com) - Interactive actuarial retirement calculator combining historical market return simulations with mortality tables.
-
-* [lifetable / Actuarial Python](https://github.com) - Open-source actuarial science libraries for mortality modeling, annuity valuation, and defined-contribution/defined-benefit liability projections.
-
-* [OpenPension / Pension Modeling Tools](https://github.com) - Policy Simulation Library open-source economic and retirement tax/benefit microsimulation models.
-
-
+* [chainladder-python](https://github.com/casact/chainladder-python) [![GitHub stars](https://img.shields.io/github/stars/casact/chainladder-python?style=social&color=white)](https://github.com/casact/chainladder-python/stargazers) - Open-source Python actuarial reserving and liability projection library maintained by the Casualty Actuarial Society. ([Source Code](https://github.com/casact/chainladder-python))
+* [lifelib](https://lifelib.io) [![GitHub stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers) - Open-source Python actuarial science library for mortality modeling, annuity valuation, and defined-contribution/defined-benefit liability projections. ([Source Code](https://github.com/lifelib-dev/lifelib))
+* [cFIREsim Open](https://cfiresim.com) [![GitHub stars](https://img.shields.io/github/stars/boknows/cFIREsim-open?style=social&color=white)](https://github.com/boknows/cFIREsim-open/stargazers) - Open-source JavaScript historical Monte Carlo and cycle-based retirement portfolio simulator for testing 401(k) longevity and withdrawal strategies. ([Source Code](https://github.com/boknows/cFIREsim-open))
+* [Retirement Planner](https://github.com/mjcrepeau/retirement-planner) [![GitHub stars](https://img.shields.io/github/stars/mjcrepeau/retirement-planner?style=social&color=white)](https://github.com/mjcrepeau/retirement-planner/stargazers) - Open-source retirement account growth and drawdown calculator supporting recurring contribution schedules and multi-year portfolio projections. ([Source Code](https://github.com/mjcrepeau/retirement-planner))
+* [pyesg](https://github.com/jason-ash/pyesg) [![GitHub stars](https://img.shields.io/github/stars/jason-ash/pyesg?style=social&color=white)](https://github.com/jason-ash/pyesg/stargazers) - Open-source economic scenario generator in Python for stochastic simulation of equities, interest rates, and pension fund liability paths. ([Source Code](https://github.com/jason-ash/pyesg))
+* [pyliferisk](https://github.com/franciscogarate/pyliferisk) [![GitHub stars](https://img.shields.io/github/stars/franciscogarate/pyliferisk?style=social&color=white)](https://github.com/franciscogarate/pyliferisk/stargazers) - Python actuarial library for life-table mortality calculations, survival probabilities, and pension/annuity valuation. ([Source Code](https://github.com/franciscogarate/pyliferisk))
+* [Owl Retirement Planner](https://github.com/mdlacasse/Owl) [![GitHub stars](https://img.shields.io/github/stars/mdlacasse/Owl?style=social&color=white)](https://github.com/mdlacasse/Owl/stargazers) - Open-source MILP retirement optimizer modeling 401(k)/IRA/Roth withdrawals, Roth conversions, Social Security timing, and US federal/state taxes. ([Source Code](https://github.com/mdlacasse/Owl))
+* [Beyond Rule 4](https://github.com/JackMorrissey/beyond-rule-4) [![GitHub stars](https://img.shields.io/github/stars/JackMorrissey/beyond-rule-4?style=social&color=white)](https://github.com/JackMorrissey/beyond-rule-4/stargazers) - Open-source Financial Independence (FIRE) withdrawal and portfolio survival calculator integrating with personal cash-flow data. ([Source Code](https://github.com/JackMorrissey/beyond-rule-4))
+* [Open Social Security](https://opensocialsecurity.com) [![GitHub stars](https://img.shields.io/github/stars/MikePiper/open-social-security?style=social&color=white)](https://github.com/MikePiper/open-social-security/stargazers) - Open-source Social Security claiming-age optimizer used alongside 401(k) and pension drawdown planning. ([Source Code](https://github.com/MikePiper/open-social-security))
+* [OG-USA](https://github.com/PSLmodels/OG-USA) [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/OG-USA?style=social&color=white)](https://github.com/PSLmodels/OG-USA/stargazers) - Policy Simulation Library open-source overlapping-generations macroeconomic and retirement tax/benefit microsimulation model. ([Source Code](https://github.com/PSLmodels/OG-USA))
+* [OpenPension](https://github.com/hasadna/open_pension) [![GitHub stars](https://img.shields.io/github/stars/hasadna/open_pension?style=social&color=white)](https://github.com/hasadna/open_pension/stargazers) - Open-source civic-tech platform for parsing, auditing, and visualizing institutional pension fund asset allocations and fee disclosures. ([Source Code](https://github.com/hasadna/open_pension))
+* [ficalc](https://ficalc.app) [![GitHub stars](https://img.shields.io/github/stars/johnschoeman/ficalc-app?style=social&color=white)](https://github.com/johnschoeman/ficalc-app/stargazers) - Open-source financial independence and retirement drawdown calculator supporting complex income streams, Social Security, and custom withdrawal rules. ([Source Code](https://github.com/johnschoeman/ficalc-app))
 
 ### Portfolio Management, Asset Allocation & Rebalancing Tools
 
-
-
-* [Portfolio Performance](https://portfolio-performance.info) - Open-source desktop application to calculate overall performance, asset allocation, and rebalancing targets across 401(k), IRA, and brokerage accounts. ([Source Code](https://github.com))
-
-* [Ghostfolio](https://ghostfol.io) - Open-source, privacy-first wealth management dashboard for tracking retirement asset classes, fees, and portfolio diversification. ([Source Code](https://github.com))
-
-* [PyPortfolioOpt](https://readthedocs.io) - Python library implementing classical and modern portfolio optimization methods (mean-variance, Black-Litterman, HRP) for target-date and model portfolios. ([Source Code](https://github.com))
-
-* [quantstats](https://github.com) - Python library for portfolio analytics, Sharpe/Sortino ratios, drawdown metrics, and benchmark tear-sheets for retirement fund evaluation.
-
-* [empyrical](https://github.com) - Open-source library of common financial risk and performance metrics used to evaluate institutional and retirement fund performance.
-
-* [ffn (Financial Functions for Python)](https://github.io) - Quantitative finance library providing performance measurement, portfolio rebalancing, and correlation analysis utilities. ([Source Code](https://github.com))
-
-
+* [Wealthfolio](https://wealthfolio.app) [![GitHub stars](https://img.shields.io/github/stars/wealthfolio/wealthfolio?style=social&color=white)](https://github.com/wealthfolio/wealthfolio/stargazers) - Local-first, open-source desktop wealth and retirement portfolio tracker with asset allocation and net-worth analytics. ([Source Code](https://github.com/wealthfolio/wealthfolio))
+* [Ghostfolio](https://ghostfol.io) [![GitHub stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers) - Open-source, privacy-first wealth management dashboard for tracking retirement asset classes, fees, and portfolio diversification. ([Source Code](https://github.com/ghostfolio/ghostfolio))
+* [quantstats](https://github.com/ranaroussi/quantstats) [![GitHub stars](https://img.shields.io/github/stars/ranaroussi/quantstats?style=social&color=white)](https://github.com/ranaroussi/quantstats/stargazers) - Python library for portfolio analytics, Sharpe/Sortino ratios, drawdown metrics, and benchmark tear-sheets for retirement fund evaluation. ([Source Code](https://github.com/ranaroussi/quantstats))
+* [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io) [![GitHub stars](https://img.shields.io/github/stars/PyPortfolio/PyPortfolioOpt?style=social&color=white)](https://github.com/PyPortfolio/PyPortfolioOpt/stargazers) - Python library implementing classical and modern portfolio optimization methods (mean-variance, Black-Litterman, HRP) for target-date and model portfolios. ([Source Code](https://github.com/PyPortfolio/PyPortfolioOpt))
+* [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) [![GitHub stars](https://img.shields.io/github/stars/dcajasn/Riskfolio-Lib?style=social&color=white)](https://github.com/dcajasn/Riskfolio-Lib/stargazers) - Quantitative strategic asset allocation and portfolio optimization library in Python supporting risk parity, hierarchical risk parity, and drawdown constraints. ([Source Code](https://github.com/dcajasn/Riskfolio-Lib))
+* [Portfolio Performance](https://portfolio-performance.info) [![GitHub stars](https://img.shields.io/github/stars/portfolio-performance/portfolio?style=social&color=white)](https://github.com/portfolio-performance/portfolio/stargazers) - Open-source desktop application to calculate overall performance, asset allocation, and rebalancing targets across 401(k), IRA, and brokerage accounts. ([Source Code](https://github.com/portfolio-performance/portfolio))
+* [ffn (Financial Functions for Python)](https://pmorissette.github.io/ffn/) [![GitHub stars](https://img.shields.io/github/stars/pmorissette/ffn?style=social&color=white)](https://github.com/pmorissette/ffn/stargazers) - Quantitative finance library providing performance measurement, portfolio rebalancing, and correlation analysis utilities. ([Source Code](https://github.com/pmorissette/ffn))
+* [skfolio](https://skfolio.org) [![GitHub stars](https://img.shields.io/github/stars/skfolio/skfolio?style=social&color=white)](https://github.com/skfolio/skfolio/stargazers) - Scikit-learn-compatible Python library for portfolio optimization, rebalancing backtests, and risk budgeting. ([Source Code](https://github.com/skfolio/skfolio))
+* [empyrical](https://github.com/quantopian/empyrical) [![GitHub stars](https://img.shields.io/github/stars/quantopian/empyrical?style=social&color=white)](https://github.com/quantopian/empyrical/stargazers) - Open-source library of common financial risk and performance metrics used to evaluate institutional and retirement fund performance. ([Source Code](https://github.com/quantopian/empyrical))
+* [PortfolioManager](https://github.com/krishnakuruvadi/portfoliomanager) [![GitHub stars](https://img.shields.io/github/stars/krishnakuruvadi/portfoliomanager?style=social&color=white)](https://github.com/krishnakuruvadi/portfoliomanager/stargazers) - Python/Django financial goal tracker for 401(k)s, mutual funds, RSUs, ESPPs, and long-term retirement milestones. ([Source Code](https://github.com/krishnakuruvadi/portfoliomanager))
 
 ### Personal Retirement Account & Net-Worth Trackers
 
-
-
-* [Actual Budget](https://actualbudget.org) - Local-first personal finance and retirement nest-egg tracking tool with multi-account balance history and forecasting. ([Source Code](https://github.com))
-
-* [Firefly III](https://firefly-iii.org) - Self-hosted personal finances manager capable of tracking recurring 401(k) contributions, employer matches, and long-term asset growth. ([Source Code](https://github.com))
-
-* [Maybe Finance](https://maybefinance.com) - Open-source personal finance and wealth management app with investment account tracking and retirement projection tools. ([Source Code](https://github.com))
-
-* [Beancount](https://github.io) - Double-entry plain-text accounting system ideal for tracking pre-tax Traditional 401(k), Roth 401(k), cost basis, and vesting schedules with precision. ([Source Code](https://github.com))
-
-* [hledger](https://hledger.org) - Cross-platform plain-text accounting software for generating multi-year retirement contribution and investment growth reports. ([Source Code](https://github.com))
-
-* [GnuCash](https://gnucash.org) - Double-entry accounting software supporting mutual fund share tracking, dividend reinvestment, and retirement account ledgers. ([Source Code](https://github.com))
-
-
+* [Maybe Finance](https://maybefinance.com) [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers) - Open-source personal finance and wealth management app with investment account tracking and retirement projection tools (archived upstream; continued by Sure). ([Source Code](https://github.com/maybe-finance/maybe))
+* [Actual Budget](https://actualbudget.org) [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) - Local-first personal finance and retirement nest-egg tracking tool with multi-account balance history and forecasting. ([Source Code](https://github.com/actualbudget/actual))
+* [Firefly III](https://firefly-iii.org) [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) - Self-hosted personal finances manager capable of tracking recurring 401(k) contributions, employer matches, and long-term asset growth. ([Source Code](https://github.com/firefly-iii/firefly-iii))
+* [Sure](https://github.com/we-promise/sure) [![GitHub stars](https://img.shields.io/github/stars/we-promise/sure?style=social&color=white)](https://github.com/we-promise/sure/stargazers) - Actively maintained community continuation of Maybe Finance for personal wealth, retirement accounts, and net-worth tracking. ([Source Code](https://github.com/we-promise/sure))
+* [Beancount](https://beancount.github.io/) [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) - Double-entry plain-text accounting system ideal for tracking pre-tax Traditional 401(k), Roth 401(k), cost basis, and vesting schedules with precision. ([Source Code](https://github.com/beancount/beancount))
+* [Ledger](https://ledger-cli.org) [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) - Fast double-entry plain-text command-line accounting engine suited for multi-decade 401(k) contribution and vesting ledgers. ([Source Code](https://github.com/ledger/ledger))
+* [hledger](https://hledger.org) [![GitHub stars](https://img.shields.io/github/stars/hledgerorg/hledger?style=social&color=white)](https://github.com/hledgerorg/hledger/stargazers) - Cross-platform plain-text accounting software for generating multi-year retirement contribution and investment growth reports. ([Source Code](https://github.com/hledgerorg/hledger))
+* [GnuCash](https://gnucash.org) [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) - Double-entry accounting software supporting mutual fund share tracking, dividend reinvestment, and retirement account ledgers. ([Source Code](https://github.com/Gnucash/gnucash))
+* [Paisa](https://github.com/ananthakumaran/paisa) [![GitHub stars](https://img.shields.io/github/stars/ananthakumaran/paisa?style=social&color=white)](https://github.com/ananthakumaran/paisa/stargazers) - Open-source personal finance and retirement net-worth dashboard built on top of plain-text ledger/hledger files. ([Source Code](https://github.com/ananthakumaran/paisa))
+* [Fava](https://beancount.github.io/fava/) [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers) - Interactive web interface and portfolio visualization frontend for Beancount plain-text retirement ledgers. ([Source Code](https://github.com/beancount/fava))
 
 ### Tax Compliance & Plan Reporting Libraries
 
-
-
-* [PolicyEngine US](https://github.com) - Open-source tax and benefit microsimulation engine modeling 401(k)/IRA contribution limits, saver's credit, and marginal tax impacts.
-
-* [Tax-Calculator](https://github.com/Tax-Calculator) - Open-source US federal individual income and payroll tax simulation model including pre-tax retirement deferral rules.
-
-* [OpenFisca US](https://github.com) - Open-source rules-as-code engine framework for encoding statutory contribution caps, nondiscrimination rules, and eligibility logic.
-
-* [pdf-lib](https://github.com) - JavaScript library for programmatically populating IRS Form 5500, Form 1099-R, and participant Summary Plan Description (SPD) documents.
+* [pdf-lib](https://pdf-lib.js.org) [![GitHub stars](https://img.shields.io/github/stars/Hopding/pdf-lib?style=social&color=white)](https://github.com/Hopding/pdf-lib/stargazers) - JavaScript library for programmatically populating IRS Form 5500, Form 1099-R, and participant Summary Plan Description (SPD) documents. ([Source Code](https://github.com/Hopding/pdf-lib))
+* [Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator) [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers) - Open-source US federal individual income and payroll tax simulation model including pre-tax retirement deferral rules. ([Source Code](https://github.com/PSLmodels/Tax-Calculator))
+* [OpenFisca Core](https://openfisca.org) [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers) - Open-source rules-as-code engine framework for encoding statutory contribution caps, nondiscrimination rules, and eligibility logic. ([Source Code](https://github.com/openfisca/openfisca-core))
+* [PolicyEngine US](https://policyengine.org) [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers) - Open-source tax and benefit microsimulation engine modeling 401(k)/IRA contribution limits, saver's credit, and marginal tax impacts. ([Source Code](https://github.com/PolicyEngine/policyengine-us))
+* [OpenTax](https://github.com/filedcom/opentax) [![GitHub stars](https://img.shields.io/github/stars/filedcom/opentax?style=social&color=white)](https://github.com/filedcom/opentax/stargazers) - Open-source U.S. federal tax calculation engine (Form 1040 rules, tax brackets, and retirement deferral tax impacts). ([Source Code](https://github.com/filedcom/opentax))
+* [PolicyEngine Core](https://github.com/PolicyEngine/policyengine-core) [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-core?style=social&color=white)](https://github.com/PolicyEngine/policyengine-core/stargazers) - Core Python microsimulation rules engine powering statutory retirement contribution caps and tax-benefit compliance modeling. ([Source Code](https://github.com/PolicyEngine/policyengine-core))
 
 
 
