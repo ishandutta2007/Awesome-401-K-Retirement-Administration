@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Awesome 401(k) and Retirement Administration Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#131c33" />
+    </linearGradient>
+
+    <radialGradient id="orbGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.0" />
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.88" />
+    </linearGradient>
+
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="bannerClip">
+      <rect width="1280" height="400" rx="20" ry="20" />
+    </clipPath>
+  </defs>
+
+  <!-- BACKGROUND LAYER -->
+  <g clip-path="url(#bannerClip)">
+    <rect width="1280" height="400" fill="url(#bgGrad)" />
+    <rect width="1280" height="400" fill="url(#gridPattern)" />
+
+    <!-- Animated ambient glowing orbs (strictly behind everything) -->
+    <circle cx="220" cy="90" r="210" fill="url(#orbViolet)">
+      <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1020" cy="290" r="240" fill="url(#orbGreen)">
+      <animate attributeName="cx" values="1020;970;1020" dur="12s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="290;250;290" dur="12s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Subtle animated background flow lines -->
+    <path d="M 0 340 Q 320 310 640 350 T 1280 315" fill="none" stroke="#334155" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.55">
+      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 45 Q 360 75 720 35 T 1280 65" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 8" opacity="0.45">
+      <animate attributeName="stroke-dashoffset" from="0" to="48" dur="8s" repeatCount="indefinite" />
+    </path>
+
+    <!-- RIGHT-SIDE DYNAMIC RETIREMENT GROWTH & FLOW CARD (x=820..1225) -->
+    <g transform="translate(820, 52)">
+      <rect x="0" y="0" width="405" height="296" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
+
+      <!-- Card header -->
+      <circle cx="24" cy="24" r="5" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="38" y="29" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#cbd5e1" letter-spacing="0.8">401(k) PLAN GROWTH &amp; MATCH FLOW</text>
+
+      <!-- Subtle horizontal chart grid -->
+      <line x1="24" y1="80" x2="381" y2="80" stroke="#334155" stroke-width="1" stroke-dasharray="3 4" />
+      <line x1="24" y1="130" x2="381" y2="130" stroke="#334155" stroke-width="1" stroke-dasharray="3 4" />
+      <line x1="24" y1="180" x2="381" y2="180" stroke="#334155" stroke-width="1" stroke-dasharray="3 4" />
+      <line x1="24" y1="225" x2="381" y2="225" stroke="#475569" stroke-width="1" />
+
+      <!-- Area under growth curve -->
+      <path d="M 28 212 C 95 204, 145 182, 200 154 C 255 126, 315 92, 376 62 L 376 225 L 28 225 Z" fill="url(#areaGrad)" />
+
+      <!-- Animated compounding curve -->
+      <path d="M 28 212 C 95 204, 145 182, 200 154 C 255 126, 315 92, 376 62" fill="none" stroke="url(#lineGrad)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="430" stroke-dashoffset="0">
+        <animate attributeName="stroke-dashoffset" values="430;0;0" keyTimes="0;0.45;1" dur="5s" repeatCount="indefinite" />
+      </path>
+
+      <!-- Animated milestone nodes -->
+      <circle cx="115" cy="190" r="4.5" fill="#6366f1" stroke="#0f172a" stroke-width="2" />
+      <circle cx="235" cy="136" r="4.5" fill="#10b981" stroke="#0f172a" stroke-width="2" />
+      <circle cx="376" cy="62" r="5.5" fill="#34d399" stroke="#0f172a" stroke-width="2">
+        <animate attributeName="r" values="5;7.5;5" dur="2.5s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Dynamic status pills inside card footer -->
+      <g transform="translate(24, 245)">
+        <rect x="0" y="0" width="110" height="28" rx="8" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45" stroke-width="1" />
+        <text x="55" y="18" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600" fill="#34d399">Pre-Tax / Roth</text>
+
+        <rect x="122" y="0" width="110" height="28" rx="8" fill="#0f172a" stroke="#6366f1" stroke-opacity="0.45" stroke-width="1" />
+        <text x="177" y="18" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600" fill="#a5b4fc">ERISA 3(16)/3(38)</text>
+
+        <rect x="244" y="0" width="113" height="28" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+        <text x="300" y="18" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600" fill="#7dd3fc">Form 5500</text>
+      </g>
+    </g>
+
+    <!-- FOREGROUND LAYER (LAST IN DOM = NEVER HIDDEN BY DYNAMIC ELEMENTS) -->
+    <g transform="translate(56, 54)">
+      <!-- Protective subtle backdrop behind title block to guarantee high contrast -->
+      <rect x="-12" y="-10" width="748" height="310" rx="16" fill="#070b14" fill-opacity="0.45" />
+
+      <!-- Top Tagline Pill -->
+      <rect x="0" y="4" width="290" height="30" rx="15" fill="#1e293b" stroke="#10b981" stroke-opacity="0.6" stroke-width="1" />
+      <circle cx="18" cy="19" r="4" fill="#10b981" />
+      <text x="32" y="23" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#34d399" letter-spacing="1.1">OPEN-SOURCE &amp; SAAS DIRECTORY</text>
+
+      <!-- Main Title -->
+      <text x="0" y="92" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.8">Awesome 401(k) &amp;</text>
+      <text x="0" y="144" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" fill="#34d399" letter-spacing="-0.8">Retirement Administration</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="188" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1">Payroll Deduction Engines · Actuarial Modeling · Portfolio Rebalancing</text>
+      <text x="0" y="214" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="400" fill="#94a3b8">Tax Compliance Libraries &amp; Commercial 401(k) Recordkeepers</text>
+
+      <!-- Feature Pills -->
+      <g transform="translate(0, 242)">
+        <rect x="0" y="0" width="142" height="34" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <text x="71" y="22" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">HRIS &amp; Payroll</text>
+
+        <rect x="154" y="0" width="160" height="34" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <text x="234" y="22" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Actuarial Engines</text>
+
+        <rect x="326" y="0" width="184" height="34" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <text x="418" y="22" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Portfolio Rebalancing</text>
+
+        <rect x="522" y="0" width="166" height="34" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <text x="605" y="22" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">SaaS Benchmarks</text>
+      </g>
+    </g>
+
+    <!-- Subtle Outer Border -->
+    <rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="20" ry="20" fill="none" stroke="#334155" stroke-width="1.5" />
+  </g>
+</svg>

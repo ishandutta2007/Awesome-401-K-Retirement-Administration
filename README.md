@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome 401(k) &amp; Retirement Administration Banner" width="100%" />
+</p>
+
 # Awesome 401(k) & Retirement Administration [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Curated directory of **open-source 401(k) & retirement plan administration software**, **HRIS payroll deduction engines**, **actuarial simulation libraries**, **portfolio rebalancing tools**, and **SaaS 401(k) recordkeepers** (with transparent pricing, company scale, and SECURE 2.0 free-offset comparisons).
