@@ -1,44 +1,24 @@
-# Awesome-401-K-Retirement-Administration
+# Awesome 401(k) & Retirement Administration [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-# Awesome 401(k) & Retirement Administration [![Awesome](https://awesome.re)](https://awesome.re)
+> Curated directory of **open-source 401(k) & retirement plan administration software**, **HRIS payroll deduction engines**, **actuarial simulation libraries**, **portfolio rebalancing tools**, and **SaaS 401(k) recordkeepers** (with transparent pricing, company scale, and SECURE 2.0 free-offset comparisons).
 
-
-
-Top 401 K Retirement Administration (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source 401(k) & retirement plan administration software, payroll deduction engines, HRIS benefits modules, portfolio rebalancing libraries, actuarial modeling tools, and commercial SaaS/hosted 401(k) recordkeepers.
-
-
+Whether you are an HR engineering team building automated pre-tax/Roth 401(k) payroll deductions, an actuary or fintech developer modeling defined-contribution (DC) retirement drawdowns and ERISA Form 5500/1099-R reporting, or an employer comparing commercial 401(k) plan administrators, this repository organizes the leading open-source repositories (ranked by GitHub stars) and hosted platforms (ranked by company scale).
 
 ## Contents
 
-
-
 - [Open-Source Software](#open-source-software)
-
   - [Full-Featured HRIS, ERP & Payroll with Benefits/401(k) Deductions](#full-featured-hris-erp--payroll-with-benefits401k-deductions)
-
   - [Retirement Planning, Withdrawal & Actuarial Simulation Engines](#retirement-planning-withdrawal--actuarial-simulation-engines)
-
   - [Portfolio Management, Asset Allocation & Rebalancing Tools](#portfolio-management-asset-allocation--rebalancing-tools)
-
   - [Personal Retirement Account & Net-Worth Trackers](#personal-retirement-account--net-worth-trackers)
-
   - [Tax Compliance & Plan Reporting Libraries](#tax-compliance--plan-reporting-libraries)
-
 - [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
+  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [Contributing](#contributing)
-
 - [License](#license)
 
-
-
 ---
-
-
 
 ## Open-Source Software
 
@@ -108,11 +88,7 @@ A curated list of the best open-source 401(k) & retirement plan administration s
 * [OpenTax](https://github.com/filedcom/opentax) [![GitHub stars](https://img.shields.io/github/stars/filedcom/opentax?style=social&color=white)](https://github.com/filedcom/opentax/stargazers) - Open-source U.S. federal tax calculation engine (Form 1040 rules, tax brackets, and retirement deferral tax impacts). ([Source Code](https://github.com/filedcom/opentax))
 * [PolicyEngine Core](https://github.com/PolicyEngine/policyengine-core) [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-core?style=social&color=white)](https://github.com/PolicyEngine/policyengine-core/stargazers) - Core Python microsimulation rules engine powering statutory retirement contribution caps and tax-benefit compliance modeling. ([Source Code](https://github.com/PolicyEngine/policyengine-core))
 
-
-
 ---
-
-
 
 ## SaaS / Hosted Platforms
 
@@ -130,3 +106,31 @@ The U.S. defined-contribution (DC) retirement administration sector oversees rou
 | [Betterment at Work](https://betterment.com) | **~$1.33B** valuation (~$215M+ est. annual revenue; >$70B AUM) | Modern 401(k) platform combining automated fiduciary investment management, personalized retirement advice, and payroll connectivity. | Solo 401(k) **$100/year** + **0.25%/yr** AUM; Employer Essential **$100/month** (billed **$1,200/year**) + **$5/active participant/month** + **0.25%/yr** AUM; Pro **$150/month** (**$1,800/year**) + **$7/participant/month** + **0.25%/yr** AUM; **$500** new / **$1,000** conversion setup fee. | **No permanently free tier or software free trial** (non-prorated annual base fee and setup fee apply upon plan launch); free sales demo available, plus SECURE 2.0 tax credit offsets up to **$5,000/yr** for 3 years for eligible SMBs. |
 | [Guideline](https://guideline.com) | **~$600M** acquisition valuation (late 2025 Gusto deal; ~$180M ARR; prior $1.15B Series D peak) | Full-service 401(k) provider built for small and mid-sized businesses featuring automated payroll integrations, low-cost index funds, and 3(16)/3(38) fiduciary services. | Starter starts at **$39–$49/month** base + **$4–$6/active participant/month** (no employer match); Core **$89–$119/month** + **$8/participant/month**; Enterprise **$149–$179/month** + per-participant fees ($0 setup/transfer fees). | **No permanently free tier or software free trial**; offers free plan consultations and qualifying ≤100-employee businesses can offset up to **$16,500** in administrative fees over 3 years via SECURE 2.0 federal tax credits. |
 | [ForUsAll](https://forusall.com) | **~$34M–$49M** VC raised (private; ~$1.5B–$1.7B AUM; revenue & valuation undisclosed) | Tech-enabled 401(k) advisor and administrator featuring automated compliance testing, 3(16) administrative fiduciary support, and alternative investment windows. | **$120/month** employer base fee + **$6/participating employee/month** + **0.20%–0.40%/yr** advisory AUM fee (**$0** standard setup fee). | **No permanently free tier or software free trial** due to legal ERISA trust and 3(16)/3(38) fiduciary onboarding; free custom consultation/demo available, and qualifying SMBs can offset up to **100% of startup costs** for 3 years via SECURE 2.0 tax credits. |
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+### What is the difference between open-source HRIS/payroll tools and commercial 401(k) recordkeepers?
+Open-source HRIS, ERP, and payroll platforms (such as Odoo, ERPNext, Frappe HRMS, and PayrollEngine) manage employee eligibility, salary structures, pre-tax/Roth deferral calculations, and general ledger accounting, whereas commercial SaaS recordkeepers (such as Fidelity NetBenefits, Empower, Human Interest, Vestwell, Betterment at Work, and Guideline) serve as regulated trust custodians, ERISA 3(16)/3(38) fiduciaries, and IRS Form 5500 filers.
+
+### Why do most SaaS 401(k) platforms lack a permanently free tier or self-serve free trial?
+Establishing an employer-sponsored 401(k) plan requires legally binding plan documents, custodial trust accounts, payroll-feed compliance, and ERISA fiduciary onboarding. Instead of software free trials, providers such as Vestwell offer promotional multi-month administrative fee waivers, and eligible small businesses (≤100 employees) can offset up to $5,000/year ($16,500 over 3 years) in plan startup and administration fees using **SECURE 2.0 federal tax credits**.
+
+### Which open-source libraries support retirement tax simulation and Form 5500 / 1099-R reporting?
+Developers building retirement and benefits software commonly combine rules engines like **PolicyEngine US**, **Tax-Calculator**, and **OpenFisca Core** for statutory deferral and tax-credit modeling with **pdf-lib** for generating IRS Form 5500, Form 1099-R, and Summary Plan Description (SPD) PDFs.
+
+---
+
+## Contributing
+
+Contributions are welcome! To suggest an open-source 401(k), payroll, actuarial, or retirement-planning repository, or to update SaaS pricing and scale metrics:
+
+1. Fork the repository and create a new branch.
+2. Verify that open-source entries link to an active public GitHub repository and include the `style=social&color=white` star badge pointing to `/stargazers` in descending star order.
+3. Verify that SaaS entries include specific starting-tier pricing, free-tier/trial limits, and company scale figures sorted descending.
+4. Open a pull request with a brief summary of your sources.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
